@@ -1,3 +1,0 @@
-# snyk policy file
-language-settings:
-  node_js: "18"
