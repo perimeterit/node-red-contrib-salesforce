@@ -57,6 +57,9 @@
     "patch-package": "^8.0.0",
     "xml2js": "^0.4.23"
   },
+  "overrides": {
+    "nforce8": "2.1.1"
+  },
   "scripts": {
     "oldtest": "mocha \"test/**/*_spec.js\"",
     "preversion": "npm test",
