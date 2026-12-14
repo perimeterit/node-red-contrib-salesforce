@@ -1,8 +1,7 @@
-diff --git a/node_modules/nforce8/index.js b/node_modules/nforce8/index.js
-index 934fc8c..2dff2d4 100644
---- a/node_modules/nforce8/index.js
-+++ b/node_modules/nforce8/index.js
-@@ -231,6 +231,8 @@ Connection.prototype.authenticate = function (data) {
+--- a/index.js	
++++ b/index.js	
+@@ -230,8 +230,10 @@
+       this.setUsername(bopts.username);
        this.setPassword(bopts.password);
        this.setSecurityToken(bopts.securityToken);
      }
@@ -11,7 +10,9 @@ index 934fc8c..2dff2d4 100644
    }
  
    opts.body = qs.stringify(bopts);
-@@ -973,7 +975,7 @@ function unsucessfullResponseCheck(res, self, opts) {
+ 
+@@ -972,9 +974,9 @@
+   }
  
    const e = new Error();
    e.statusCode = res.status;
@@ -20,11 +21,10 @@ index 934fc8c..2dff2d4 100644
  
    // Salesforce sends internal errors as Array
    if (_.isArray(body) && body.length > 0) {
-diff --git a/node_modules/nforce8/lib/util.js b/node_modules/nforce8/lib/util.js
-index 3b553d5..acc221c 100644
---- a/node_modules/nforce8/lib/util.js
-+++ b/node_modules/nforce8/lib/util.js
-@@ -1,8 +1,7 @@
+     e.message = body[0].message;
+--- a/lib/util.js	
++++ b/lib/util.js	
+@@ -1,9 +1,8 @@
  /* Checks if a header exists (case insensitive) and contains a value */
  const checkHeaderCaseInsensitive = (headers, key, searchfor) => {
 -  const lower = key.toLowerCase;
@@ -35,3 +35,4 @@ index 3b553d5..acc221c 100644
    return headerContent ? headerContent.includes(searchfor) : false;
  };
  
+ const isJsonResponse = (res) => {
