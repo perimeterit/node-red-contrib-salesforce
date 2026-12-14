@@ -1,0 +1,60 @@
+{
+  "name": "nforce8",
+  "description": "Forked from nforce by Kevin O'Hara <kevnohara80@gmail.com> (http://kevinmohara.com) for use in NodeRED (PI patched: res.text fix, util.js header fix, client_credentials)",
+  "version": "2.1.1-pi.1",
+  "author": "Stephan H. Wissel <stephan@wissel.net> (https://wissel.net)",
+  "contributors": [
+    {
+      "name": "Stephan H. Wissel",
+      "url": "https://wissel.net",
+      "email": "stephan@wissel.net"
+    },
+    {
+      "name": "Srikanth Ramakrishnan",
+      "email": "srikanth.r@salesforce.com"
+    },
+    {
+      "name": "Todd Hiles",
+      "url": "https://github.com/moonrockfamily/nforce8",
+      "email": "2ToddHiles@gmail.com"
+    }
+  ],
+  "keywords": [
+    "salesforce",
+    "salesforce.com",
+    "force.com",
+    "database.com",
+    "sfdc",
+    "forcedotcom",
+    "rest",
+    "api"
+  ],
+  "sfdx": {
+    "api": "v45.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/stwissel/nforce8.git"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "faye": "^1.4.0",
+    "lodash": "^4.17.21",
+    "mime": "^3.0.0",
+    "node-fetch": "^2.6.8"
+  },
+  "engines": {
+    "node": ">18.0"
+  },
+  "bugs": {
+    "url": "http://github.com/stwissel/nforce8/issues"
+  },
+  "nyc": {
+    "exclude": [
+      "examples",
+      "docs"
+    ]
+  },
+  "license": "MIT",
+  "snyk": true
+}

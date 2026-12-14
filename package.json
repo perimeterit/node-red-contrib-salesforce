@@ -53,9 +53,11 @@
   "dependencies": {
     "faye": "^1.4.0",
     "graphql": "^16.6.0",
-    "nforce8": "2.1.1",
-    "patch-package": "^8.0.0",
+    "nforce8": "file:vendor/nforce8",
     "xml2js": "^0.4.23"
+  },
+  "overrides": {
+    "nforce8": "$nforce8"
   },
   "scripts": {
     "oldtest": "mocha \"test/**/*_spec.js\"",
@@ -64,8 +66,7 @@
     "postversion": "git push && git push --tags",
     "coveralls": "cat ./coverage/lcov.info | coveralls",
     "snyk-protect": "node_modules/.bin/snyk-protect",
-    "prepare": "npm run snyk-protect",
-    "postinstall": "patch-package"
+    "prepare": "npm run snyk-protect"
   },
   "publishConfig": {
     "access": "public"
